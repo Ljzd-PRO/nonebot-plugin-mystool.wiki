@@ -1,20 +1,9 @@
 # mysTool插件 - Wiki文档
 
-## ⚙️ 部署与安装
-1. 部署NoneBot QQ机器人
-
-📖 查阅官方文档: https://v2.nonebot.dev/docs/start/installation
-
-2. 安装 OneBot V11 协议适配器
-```bash
-nb adapter install nonebot-adapter-onebot
-```
-
-3. 安装本插件
-```bash
-nb plugin install nonebot-plugin-mystool
-```
-
-4. 配置插件（可选）
-
-📖 请查看配置文件的 [🔗说明文档]()
+## 功能和特性
+- 短信验证登录，免抓包获取Cookie
+- 自动完成每日米游币任务
+- 自动进行游戏签到
+- 可制定米游币商品兑换计划，到点兑换
+- 可支持多个QQ账号，每个QQ账号可绑定多个米哈游账户
+- QQ推送执行结果通知
