@@ -1,6 +1,8 @@
 ## ⚙️ 部署与安装
 
-**1. 部署 NoneBot QQ 机器人**
+> 如果您已经配置好 NoneBot，可跳过前面的安装步骤
+
+**1. 部署 NoneBot 机器人**
 
 📖 查阅官方文档: https://v2.nonebot.dev/docs/start/installation
 
@@ -10,12 +12,24 @@
 nb adapter install nonebot-adapter-onebot
 ```
 
-**3. 安装本插件**
+**3. 部署 go-cqhttp**
+
+📖 查阅官方文档: https://docs.go-cqhttp.org/guide/quick_start.html#基础教程
+
+**4. 安装本插件**
 
 ```bash
 nb plugin install nonebot-plugin-mystool
 ```
 
-**4. 配置插件（可选）**
+**5. 配置插件（可选）**
 
 📖 请查看插件配置的 [📄 说明文档]()
+
+**6. 启动机器人**
+
+在机器人工作目录下，执行
+
+```bash
+nb run
+```
