@@ -4,11 +4,11 @@
 [机器人和插件的安装](Installation)<br>
 
 **功能说明**<br>
-[命令总览](Information/Command)<br>
-[绑定账号(登录)](Information/Account)<br>
+[绑定账号(登录)](Information#登录绑定米哈游账户)<br>
 [米游币每日任务](Information/Missions)<br>
 [游戏签到](Information/SignIn)<br>
 [商品兑换](Information/Exchange)<br>
+[命令总览](Information/Command)<br>
 
 **插件配置**<br>
 [全局](Configuration/Config)<br>
