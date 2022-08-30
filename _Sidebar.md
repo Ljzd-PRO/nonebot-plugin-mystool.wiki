@@ -5,7 +5,7 @@
 
 **功能说明**<br>
 [绑定账号(登录)](Information#登录绑定米哈游账户)<br>
-[米游币每日任务](Information/Missions)<br>
+[米游币每日任务](Information#米游币任务)<br>
 [游戏签到](Information/SignIn)<br>
 [商品兑换](Information/Exchange)<br>
 [命令总览](Information/Command)<br>
