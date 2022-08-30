@@ -78,3 +78,5 @@
 > 如果失败请手动前往 App 签到。
 
 ### 演示
+![Wiki-Information-gameSign](https://user-images.githubusercontent.com/63289359/187539167-12674a58-29ce-41f9-a4f9-3e940c2481ac.JPG)
+
