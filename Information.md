@@ -2,14 +2,14 @@
 
 包含插件各项功能的使用方法
 
-### [绑定账号(登录)](Information-Login)
+### 🔐 [绑定账号(登录)](Information-Login)
 
-### [米游币每日任务](Information-Mission)
+### 📅 [米游币每日任务](Information-Mission)
 
-### [游戏签到](Information-GameSign)
+### 🗓️ [游戏签到](Information-GameSign)
 
-### [商品兑换](Information-Exchange)
+### ⚖️ [商品兑换](Information-Exchange)
 
-### [获取帮助信息](Information-Helper)
+### 📖 [获取帮助信息](Information-Helper)
 
-### [用户设置](Information-Setting)
+### ⚙️ [用户设置](Information-Setting)
