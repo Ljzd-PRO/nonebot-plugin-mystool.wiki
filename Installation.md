@@ -32,7 +32,7 @@ pip install nonebot-plugin-mystool
 
 **5. 配置插件（可选）**
 
-📖 请查看插件配置的 [📄 说明文档]()
+📖 请查看插件配置的 [📄说明文档](Configuration)
 
 **6. 启动机器人**
 
