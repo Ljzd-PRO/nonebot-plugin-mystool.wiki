@@ -98,6 +98,8 @@ class Config(BaseModel, extra=Extra.ignore):
 
 `True`
 
+---
+
 ### LOG_PATH
 
 #### 说明
@@ -109,6 +111,8 @@ class Config(BaseModel, extra=Extra.ignore):
 #### 默认值
 
 `PATH / "mystool.log`
+
+---
 
 ### LOG_ROTATION
 
@@ -146,6 +150,8 @@ NTP 服务器地址，用于获取网络时间。
 
 `"ntp.aliyun.com"`
 
+---
+
 ### MAX_RETRY_TIMES
 
 #### 说明
@@ -157,6 +163,8 @@ NTP 服务器地址，用于获取网络时间。
 #### 默认值
 
 `5`
+
+---
 
 ### SLEEP_TIME
 
@@ -172,6 +180,8 @@ NTP 服务器地址，用于获取网络时间。
 
 `5`
 
+---
+
 ### SLEEP_TIME_RETRY
 
 #### 说明
@@ -186,6 +196,8 @@ NTP 服务器地址，用于获取网络时间。
 
 `3`
 
+---
+
 ### TIME_OUT
 
 #### 说明
@@ -199,6 +211,8 @@ NTP 服务器地址，用于获取网络时间。
 #### 默认值
 
 `None`
+
+---
 
 ### GITHUB_PROXY
 
