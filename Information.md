@@ -2,7 +2,7 @@
 
 包含插件各项功能的使用方法
 
-### [绑定账号(登录)](Information-GameSign)
+### [绑定账号(登录)](Information-Login)
 
 ### [米游币每日任务](Information-Mission)
 

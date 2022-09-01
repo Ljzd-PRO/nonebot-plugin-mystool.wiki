@@ -4,7 +4,7 @@
 [机器人和插件的安装](Installation)<br>
 
 **功能说明**<br>
-[绑定账号(登录)](Information-GameSign)<br>
+[绑定账号(登录)](Information-Login)<br>
 [米游币每日任务](Information-Mission)<br>
 [游戏签到](Information-GameSign)<br>
 [商品兑换](Information-Exchange)<br>
