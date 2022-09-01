@@ -12,6 +12,8 @@
 class Config(BaseModel, extra=Extra.ignore):
 ```
 
+---
+
 ### ENCODING
 
 #### 说明
@@ -57,6 +59,8 @@ class Config(BaseModel, extra=Extra.ignore):
 
 `""`
 
+---
+
 ### PLUGIN_NAME
 
 #### 说明
@@ -68,6 +72,8 @@ class Config(BaseModel, extra=Extra.ignore):
 #### 默认值
 
 `"nonebot-plugin-mystool"`
+
+---
 
 ### LOG_HEAD
 
