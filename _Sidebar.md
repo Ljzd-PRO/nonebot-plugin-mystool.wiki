@@ -9,7 +9,7 @@
 [游戏签到](Information#游戏签到)<br>
 [商品兑换](Information#商品兑换)<br>
 [获取帮助信息](Information#获取帮助)<br>
-[是否启用通知等设置](Information#用户设置)<br>
+[用户设置](Information#用户设置)<br>
 
 **插件配置**<br>
 [全局](Configuration/Config)<br>
