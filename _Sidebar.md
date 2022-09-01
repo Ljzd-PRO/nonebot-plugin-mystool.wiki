@@ -15,6 +15,3 @@
 [全局](Configuration/Config)<br>
 [商品信息图片生成](Configuration/GoodListImage)<br>
 [网络请求设备信息](Configuration/DeviceConfig)<br>
-
-**常见问题**<br>
-[各类报错](Question/Traceback)<br>
