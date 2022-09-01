@@ -252,3 +252,27 @@ https://github.com/adobe-fonts/source-han-sans
 #### 默认值
 
 `"00:35"`
+
+## 商品信息图片生成 `class GoodListImage`
+
+在源码 [`config.py`](https://github.com/Ljzd-PRO/nonebot-plugin-mysTool/blob/main/src/nonebot-plugin-mystool/config.py) 中更改
+
+- 位置:
+
+```python
+class GoodListImage(BaseModel, extra=Extra.ignore):
+```
+
+一般不需要更改本类设置，具体说明请看源码注释。
+
+## 网络请求设备信息 `class DeviceConfig`
+
+在源码 [`config.py`](https://github.com/Ljzd-PRO/nonebot-plugin-mysTool/blob/main/src/nonebot-plugin-mystool/config.py) 中更改
+
+- 位置:
+
+```python
+class DeviceConfig(BaseModel, extra=Extra.ignore):
+```
+
+一般**不建议更改**本类设置，会影响各项功能，具体说明请看源码注释。
