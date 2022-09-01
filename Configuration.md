@@ -263,7 +263,12 @@ https://github.com/adobe-fonts/source-han-sans
 class GoodListImage(BaseModel, extra=Extra.ignore):
 ```
 
+除了 `FONT_PATH` \
 一般不需要更改本类设置，具体说明请看源码注释。
+
+在缺少字体的时候插件从 GitHub 下载开源字体 \
+Source Han Sans 思源黑体 \
+https://github.com/adobe-fonts/source-han-sans
 
 ## 网络请求设备信息 `class DeviceConfig`
 
@@ -274,5 +279,14 @@ class GoodListImage(BaseModel, extra=Extra.ignore):
 ```python
 class DeviceConfig(BaseModel, extra=Extra.ignore):
 ```
+
+除了以下项:
+
+- `X_RPC_DEVICE_NAME_MOBILE`
+- `X_RPC_DEVICE_NAME_PC`
+- `X_RPC_DEVICE_NAME_ANDROID`
+- `X_RPC_DEVICE_MODEL_MOBILE`
+- `X_RPC_DEVICE_MODEL_PC`
+- `X_RPC_DEVICE_MODEL_ANDROID`
 
 一般**不建议更改**本类设置，会影响各项功能，具体说明请看源码注释。
