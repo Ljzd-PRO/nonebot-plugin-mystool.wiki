@@ -4,12 +4,12 @@
 [机器人和插件的安装](Installation)<br>
 
 **功能说明**<br>
-[绑定账号(登录)](Information/GameSign.md)<br>
-[米游币每日任务](Information/Mission.md)<br>
-[游戏签到](Information/GameSign.md)<br>
-[商品兑换](Information/Exchange.md)<br>
-[获取帮助信息](Information/Helper.md)<br>
-[用户设置](Information/Setting.md)<br>
+[绑定账号(登录)](Information-GameSign)<br>
+[米游币每日任务](Information-Mission)<br>
+[游戏签到](Information-GameSign)<br>
+[商品兑换](Information-Exchange)<br>
+[获取帮助信息](Information-Helper)<br>
+[用户设置](Information-Setting)<br>
 
 **插件配置**<br>
 [全局](Configuration#全局配置-class-config)<br>
