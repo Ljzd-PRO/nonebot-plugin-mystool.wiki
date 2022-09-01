@@ -24,6 +24,8 @@ class Config(BaseModel, extra=Extra.ignore):
 
 `"utf-8"`
 
+---
+
 ### MAX_USER
 
 #### 说明
