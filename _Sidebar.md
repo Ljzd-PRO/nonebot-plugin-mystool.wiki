@@ -14,4 +14,4 @@
 **插件配置**<br>
 [全局](Configuration#全局配置-class-config)<br>
 [商品信息图片生成](Configuration#商品信息图片生成-class-GoodListImage)<br>
-[网络请求设备信息](Configuration#商品信息图片生成-class-DeviceConfig)<br>
+[网络请求设备信息](Configuration#网络请求设备信息-class-DeviceConfig)<br>
