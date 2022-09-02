@@ -111,6 +111,11 @@ class Config(BaseModel, extra=Extra.ignore):
 
 日志保存路径。
 
+`PATH` 定义:
+```python
+# ROOT_PATH 为机器人根目录
+ROOT_PATH / "data" / "nonebot-plugin-mystool"
+```
 与上一项配置有关。
 
 ### 默认值
