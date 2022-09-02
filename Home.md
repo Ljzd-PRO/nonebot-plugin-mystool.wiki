@@ -15,4 +15,4 @@
 /帮助
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration#COMMAND_START)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)

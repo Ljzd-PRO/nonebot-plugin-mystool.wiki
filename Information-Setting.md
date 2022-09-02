@@ -10,7 +10,7 @@
 /设置
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration#COMMAND_START)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
 
 使用命令后，你将收到设置功能的使用说明。
 
@@ -20,7 +20,7 @@
 /账号设置
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration#COMMAND_START)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
 
 使用命令后，机器人将询问你要对你绑定的哪个账户进行设置。
 
@@ -32,7 +32,7 @@
 /通知设置
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration#COMMAND_START)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
 
 使用命令后，你将可以开启或关闭通知。
 

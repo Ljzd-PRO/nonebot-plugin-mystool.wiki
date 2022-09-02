@@ -10,7 +10,7 @@
 /兑换
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration#COMMAND_START)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
 
 使用命令后，机器人将会发送你绑定的每个米哈游账号的所有兑换计划信息 \
 你可以查看未来将要执行的兑换计划
@@ -31,7 +31,7 @@
 /兑换 - <商品ID>
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration#COMMAND_START)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
 
 使用新增兑换计划的命令后，插件将在后台获取商品信息和兑换时间，并设置兑换的定时任务。
 
@@ -45,7 +45,7 @@
 
 > `[分区]` 是可选参数
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration#COMMAND_START)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
 
 推荐直接使用 `/商品` 命令，机器人将会询问你要查看哪个分区（原神、崩坏三、米游社等）的商品信息 \
 也可以使用例如 `/商品 原神` 命令来直接获取该分区的商品信息
@@ -63,7 +63,7 @@
 /商品 更新
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration#COMMAND_START)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
 
 使用后，插件将在后台即刻生成商品信息图片。
 
