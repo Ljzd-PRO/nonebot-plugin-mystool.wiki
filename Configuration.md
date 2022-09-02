@@ -226,10 +226,9 @@ NTP 服务器地址，用于获取网络时间。
 
 #### 说明
 
-GitHub 代理加速服务器(若为 `""` 空字符串则不启用)
+GitHub 代理加速服务器(若为 `""` 空字符串则不启用)。
 
-用于在缺少字体的时候从 GitHub 下载开源字体
-
+用于在缺少字体的时候从 GitHub 下载开源字体  \
 Source Han Sans 思源黑体 \
 https://github.com/adobe-fonts/source-han-sans
 
@@ -252,6 +251,22 @@ https://github.com/adobe-fonts/source-han-sans
 #### 默认值
 
 `"00:35"`
+
+---
+
+### EXCHANGE_THREAD
+
+#### 说明
+
+米游币商品兑换线程数。
+
+为了应对网络问题，采用了异步多线程。
+
+**一般不需要更改。**
+
+#### 默认值
+
+`3`
 
 ## 商品信息图片生成 `class GoodListImage`
 
