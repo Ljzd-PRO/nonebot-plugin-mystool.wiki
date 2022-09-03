@@ -1,4 +1,4 @@
-# 全局配置 `class Config`
+# ⚙️ 全局配置 `class Config`
 
 在源码 [`config.py`](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/blob/main/src/nonebot-plugin-mystool/config.py) 中更改
 

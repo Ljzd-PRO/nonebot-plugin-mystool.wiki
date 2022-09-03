@@ -1,4 +1,4 @@
-# 网络请求设备信息 `class DeviceConfig`
+# 📲 网络请求设备信息 `class DeviceConfig`
 
 在源码 [`config.py`](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/blob/main/src/nonebot-plugin-mystool/config.py) 中更改
 
