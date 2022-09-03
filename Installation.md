@@ -21,13 +21,13 @@ nb adapter install nonebot-adapter-onebot
 通过脚手架
 
 ```bash
-nb plugin install nonebot-plugin-mystool
+nb plugin install nonebot_plugin_mystool
 ```
 
 通过 PyPI
 
 ```bash
-pip install nonebot-plugin-mystool
+pip install nonebot_plugin_mystool
 ```
 
 **5. 配置插件（可选）**
