@@ -79,7 +79,7 @@ class Config(BaseModel, extra=Extra.ignore):
 
 ### 默认值
 
-`"nonebot-plugin-mystool"`
+`"nonebot_plugin_mystool"`
 
 ---
 
