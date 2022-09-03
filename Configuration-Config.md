@@ -14,7 +14,7 @@ class Config(BaseModel, extra=Extra.ignore):
 
 ### 说明
 
-文件读写编码
+文件读写编码。
 
 **一般不需要更改。**
 
@@ -28,13 +28,25 @@ class Config(BaseModel, extra=Extra.ignore):
 
 ### 说明
 
-最多支持的 QQ 用户数量
+最多支持的 QQ 用户数量。
 
-防止用户过多，导致风控
+防止用户过多，导致风控。
 
 ### 默认值
 
 `10`
+
+---
+
+## ADD_FRIEND_ACCEPT
+
+### 说明
+
+是否自动同意好友申请。
+
+### 默认值
+
+`True`
 
 ---
 
@@ -71,6 +83,10 @@ class Config(BaseModel, extra=Extra.ignore):
 
 ---
 
+**⬇️ 以下是 日志相关 设置 ⬇️**
+
+---
+
 ## LOG_HEAD
 
 ### 说明
@@ -96,7 +112,7 @@ class Config(BaseModel, extra=Extra.ignore):
 
 **若插件于 plugins 目录加载时，需要设置 [📃LOG_HEAD](#loghead) 才能筛选出本插件的日志并保存**
 
-开启可以方便以后出错了排查问题  \
+开启可以方便以后出错了排查问题 \
 关闭也问题不大
 
 ### 默认值
@@ -112,10 +128,12 @@ class Config(BaseModel, extra=Extra.ignore):
 日志保存路径。
 
 `PATH` 定义:
+
 ```python
 # ROOT_PATH 为机器人根目录
 ROOT_PATH / "data" / "nonebot-plugin-mystool"
 ```
+
 与上一项配置有关。
 
 ### 默认值
@@ -146,6 +164,10 @@ Union[str, int, datetime.time, datetime.timedelta, loguru.RotationFunction]
 
 ---
 
+**⬆️ 以上是 DS salt 设置 ⬆️**
+
+---
+
 ## NTP_SERVER
 
 ### 说明
@@ -173,6 +195,10 @@ NTP 服务器地址，用于获取网络时间。
 ### 默认值
 
 `5`
+
+---
+
+**⬇️ 以下是 冷却、超时时间 设置 ⬇️**
 
 ---
 
@@ -224,6 +250,10 @@ NTP 服务器地址，用于获取网络时间。
 
 ---
 
+**⬆️ 以上是 冷却、超时时间 设置 ⬆️**
+
+---
+
 ## GITHUB_PROXY
 
 ### 说明
@@ -252,7 +282,7 @@ https://github.com/adobe-fonts/source-han-sans
 
 ### 默认值
 
-`"00:35"`
+`"00:30"`
 
 ---
 
@@ -269,3 +299,53 @@ https://github.com/adobe-fonts/source-han-sans
 ### 默认值
 
 `3`
+
+---
+
+**⬇️ 以下是 DS salt 设置 ⬇️**
+
+---
+
+## SALT_IOS
+
+### 说明
+
+生成 iOS 设备的网络请求 Headers 中 DS 所需的 salt。
+
+**只有米哈游 salt 变动时需要更改。**
+
+### 默认值
+
+`"YVEIkzDFNHLeKXLxzqCA9TzxCpWwbIbk"`
+
+---
+
+## SALT_ANDROID
+
+### 说明
+
+生成安卓设备的网络请求 Headers 中 DS 所需的 salt。
+
+**只有米哈游 salt 变动时需要更改。**
+
+**一般不需要更改。**
+
+### 默认值
+
+`"n0KjuIrKgLHh08LWSCYP0WXlVXaYvV64"`
+
+---
+
+## SALT_ANDROID_NEW
+
+### 说明
+
+传入 content 和 url 参数生成安卓设备的网络请求 Headers 中 DS 所需的 salt。
+
+**只有米哈游 salt 变动时需要更改。**
+
+**一般不需要更改。**
+
+### 默认值
+
+`"t0qEgfub6cvueAPgR5m9aQWWVciEer7v"`
