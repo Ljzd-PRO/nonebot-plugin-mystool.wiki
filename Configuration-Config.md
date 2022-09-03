@@ -61,7 +61,7 @@ class Config(BaseModel, extra=Extra.ignore):
 
 例如 `/mt 登录`、`/mt 商品` ...
 
-> 此处使用了 NoneBot 默认命令开头符号 `/`
+> 此处使用了 NoneBot2 默认命令开头符号 `/`
 
 ### 默认值
 

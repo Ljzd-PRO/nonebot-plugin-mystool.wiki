@@ -1,8 +1,8 @@
 ## 🛠️ 部署与安装
 
-> 如果您已经配置好 NoneBot，可跳过前面的安装步骤
+> 如果您已经配置好 NoneBot2，可跳过前面的安装步骤
 
-**1. 部署 NoneBot 机器人**
+**1. 部署 NoneBot2 机器人**
 
 📖 查阅官方文档: https://v2.nonebot.dev/docs/start/installation
 
