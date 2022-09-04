@@ -164,7 +164,7 @@ Union[str, int, datetime.time, datetime.timedelta, loguru.RotationFunction]
 
 ---
 
-**⬆️ 以上是 DS salt 设置 ⬆️**
+**⬆️ 以上是 日志相关 设置 ⬆️**
 
 ---
 
