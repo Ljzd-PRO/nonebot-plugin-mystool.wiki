@@ -20,16 +20,21 @@ nb adapter install nonebot-adapter-onebot
 
 ### 通过脚手架
 
+#### 安装
+
 ```bash
 nb plugin install nonebot_plugin_mystool
 ```
 
-> 卸载
-> ```bash
-> nb plugin uninstall nonebot_plugin_mystool
-> ```
+#### 卸载
+
+```bash
+nb plugin uninstall nonebot_plugin_mystool
+```
 
 ### 通过 PyPI
+
+#### 安装
 
 1. 终端使用命令
 
@@ -57,10 +62,33 @@ plugins = ["nonebot_plugin_mystool"]
 # ...
 ```
 
-> 卸载
-> ```bash
-> pip uninstall nonebot_plugin_mystool
-> ```
+#### 卸载
+
+1. 终端使用命令
+
+```bash
+pip uninstall nonebot_plugin_mystool
+```
+
+2. 修改机器人目录的 `pyproject.toml` 文件
+
+```toml
+# ...
+[tool.nonebot]
+# ...
+plugins = ["nonebot_plugin_mystool"]
+# ...
+```
+
+⬇️ 在 `[tool.nonebot] plugins` 中删除 `"nonebot_plugin_mystool"` ⬇️
+
+```toml
+# ...
+[tool.nonebot]
+# ...
+plugins = []
+# ...
+```
 
 ## 5. 配置插件（可选）
 
