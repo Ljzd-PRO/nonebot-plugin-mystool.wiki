@@ -24,11 +24,21 @@ nb adapter install nonebot-adapter-onebot
 nb plugin install nonebot_plugin_mystool
 ```
 
+> 卸载
+> ```bash
+> nb plugin uninstall nonebot_plugin_mystool
+> ```
+
 通过 PyPI
 
 ```bash
 pip install nonebot_plugin_mystool
 ```
+
+> 卸载
+> ```bash
+> pip uninstall nonebot_plugin_mystool
+> ```
 
 **5. 配置插件（可选）**
 
