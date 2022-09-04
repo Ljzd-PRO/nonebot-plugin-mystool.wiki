@@ -8,6 +8,7 @@
 [📅米游币每日任务](Information-Mission)<br>
 [🗓️游戏签到](Information-GameSign)<br>
 [🛒商品兑换](Information-Exchange)<br>
+[📦设置收货地址](Information-Address)<br>
 [📖获取帮助信息](Information-Helper)<br>
 [⚙️用户设置](Information-Setting)<br>
 
