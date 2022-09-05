@@ -10,6 +10,8 @@
 
 ### ⚖️ [商品兑换](Information-Exchange)
 
+### 📦 [选择收货地址](Information-Address)
+
 ### 📖 [获取帮助信息](Information-Helper)
 
 ### ⚙️ [用户设置](Information-Setting)
