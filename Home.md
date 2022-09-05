@@ -20,4 +20,9 @@
 > ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
 
 ## PyPI 项目链接
+
 **🔗 https://pypi.org/project/nonebot-plugin-mystool/**
+
+## 项目计划
+
+**🔗 https://github.com/Ljzd-PRO/nonebot-plugin-mystool/labels/enhancement**
