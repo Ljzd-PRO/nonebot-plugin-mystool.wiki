@@ -336,11 +336,11 @@ https://github.com/adobe-fonts/source-han-sans
 
 ---
 
-## SALT_ANDROID_NEW
+## SALT_DATA
 
 ### 说明
 
-传入 content 和 url 参数生成安卓设备的网络请求 Headers 中 DS 所需的 salt。
+传入 网络请求的 content 生成安卓设备的网络请求 Headers 中 DS 所需的 salt。
 
 **只有米哈游 salt 变动时需要更改。**
 
@@ -349,3 +349,19 @@ https://github.com/adobe-fonts/source-han-sans
 ### 默认值
 
 `"t0qEgfub6cvueAPgR5m9aQWWVciEer7v"`
+
+---
+
+## SALT_PARAMS
+
+### 说明
+
+传入 url参数 生成安卓设备的网络请求 Headers 中 DS 所需的 salt。
+
+**只有米哈游 salt 变动时需要更改。**
+
+**一般不需要更改。**
+
+### 默认值
+
+`"xV8v4Qu54lUKrEYFZkJhB8cuOh9Asafs"`
