@@ -12,7 +12,9 @@
 
 ## 3. 安装 OneBot V11 协议适配器 以及配置连接
 
-📖 查阅官方文档: https://v2.nonebot.dev/docs/start/installation
+📖 查阅官方文档:
+- https://onebot.adapters.nonebot.dev/docs/guide/installation
+- https://onebot.adapters.nonebot.dev/docs/guide/setup
 
 ## 4. 安装本插件
 
