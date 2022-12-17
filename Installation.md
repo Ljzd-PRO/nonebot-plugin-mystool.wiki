@@ -6,15 +6,13 @@
 
 📖 查阅官方文档: https://v2.nonebot.dev/docs/start/installation
 
-## 2. 安装 OneBot V11 协议适配器
-
-```bash
-nb adapter install nonebot-adapter-onebot
-```
-
-## 3. 部署 go-cqhttp
+## 2. 部署 go-cqhttp
 
 📖 查阅官方文档: https://docs.go-cqhttp.org/guide/quick_start.html#基础教程
+
+## 3. 安装 OneBot V11 协议适配器 以及配置连接
+
+📖 查阅官方文档: https://v2.nonebot.dev/docs/start/installation
 
 ## 4. 安装本插件
 
