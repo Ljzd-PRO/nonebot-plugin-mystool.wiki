@@ -110,7 +110,7 @@ class Config(BaseModel, extra=Extra.ignore):
 
 是否输出日志到文件。
 
-**若插件于 plugins 目录加载时，需要设置 [📃LOG_HEAD](#loghead) 才能筛选出本插件的日志并保存**
+**若插件于 plugins 目录加载时，需要设置 [📃LOG_HEAD](#LOG_HEAD) 才能筛选出本插件的日志并保存**
 
 开启可以方便以后出错了排查问题 \
 关闭也问题不大
