@@ -12,8 +12,8 @@
 
 ### 📦 [选择收货地址](Information-Address)
 
-### 📖 [获取帮助信息](Information-Helper)
-
 ### 📊 [原神实时便笺(树脂、洞天等信息)](Information-GenshinStatus)
+
+### 📖 [获取帮助信息](Information-Helper)
 
 ### ⚙️ [用户设置](Information-Setting)
