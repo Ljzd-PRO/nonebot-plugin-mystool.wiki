@@ -1,6 +1,6 @@
 # 📂 商品信息图片生成 `class GoodListImage`
 
-在源码 [`config.py`](https://github.com/Ljzd-PRO/nonebot_plugin_mystool/blob/main/src/nonebot-plugin-mystool/config.py) 中更改
+在源码 [`config.py`](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/blob/stable/src/nonebot_plugin_mystool/config.py) 中更改
 
 - 位置:
 
