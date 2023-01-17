@@ -50,6 +50,18 @@ class Config(BaseModel, extra=Extra.ignore):
 
 ---
 
+## ADD_FRIEND_WELCOME
+
+### 说明
+
+用户添加机器人为好友以后，是否自动发送使用指引信息。
+
+### 默认值
+
+`True`
+
+---
+
 ## COMMAND_START
 
 ### 说明
