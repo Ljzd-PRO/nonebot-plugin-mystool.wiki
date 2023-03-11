@@ -1,17 +1,11 @@
-# 📂 商品信息图片生成 `class GoodListImage`
+# 📂 商品信息图片生成 `goodListImage`
 
-在源码 [`config.py`](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/blob/stable/src/nonebot_plugin_mystool/config.py) 中更改
-
-- 位置:
-
-```python
-class GoodListImage(BaseModel, extra=Extra.ignore):
-```
+在 nonebot 目录下 `data/nonebot-plugin-mystool/config.json` 中更改
 
 ---
 
 除了 `FONT_PATH` \
-一般不需要更改本类设置，具体说明请看源码注释。
+一般不需要更改本类设置，具体说明请看 [🔗源码](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/blob/v0.2.3/src/nonebot_plugin_mystool/config.py) 注释。
 
 在缺少字体的时候插件从 GitHub 下载开源字体 \
 Source Han Sans 思源黑体 \
