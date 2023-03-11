@@ -290,6 +290,20 @@ https://github.com/adobe-fonts/source-han-sans
 
 ---
 
+##  RESIN_CHECK_INTERVAL
+
+### 说明
+
+每次检查原神便笺间隔
+
+- 单位: 分钟
+
+### 默认值
+
+`60`
+
+---
+
 ## EXCHANGE_THREAD
 
 ### 说明
