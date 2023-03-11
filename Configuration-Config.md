@@ -1,12 +1,6 @@
 # ⚙️ 全局配置 `class Config`
 
-在源码 [`config.py`](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/blob/main/src/nonebot-plugin-mystool/config.py) 中更改
-
-- 位置:
-
-```python
-class Config(BaseModel, extra=Extra.ignore):
-```
+在 nonebot 目录下 `data/nonebot-plugin-mystool/config.json` 中更改
 
 ---
 
@@ -46,7 +40,7 @@ class Config(BaseModel, extra=Extra.ignore):
 
 ### 默认值
 
-`True`
+`true`
 
 ---
 
@@ -58,7 +52,7 @@ class Config(BaseModel, extra=Extra.ignore):
 
 ### 默认值
 
-`True`
+`true`
 
 ---
 
@@ -129,7 +123,7 @@ class Config(BaseModel, extra=Extra.ignore):
 
 ### 默认值
 
-`True`
+`true`
 
 ---
 
@@ -139,18 +133,16 @@ class Config(BaseModel, extra=Extra.ignore):
 
 日志保存路径。
 
+### 默认值
+
+`PATH / "mystool.log`
+
 `PATH` 定义:
 
 ```python
 # ROOT_PATH 为机器人根目录
-ROOT_PATH / "data" / "nonebot-plugin-mystool"
+PATH = ROOT_PATH / "data" / "nonebot-plugin-mystool"
 ```
-
-与上一项配置有关。
-
-### 默认值
-
-`PATH / "mystool.log`
 
 ---
 
@@ -250,7 +242,7 @@ NTP 服务器地址，用于获取网络时间。
 
 ### 说明
 
-网络请求超时时间(若为 `None` 则不启用)
+网络请求超时时间(若为 `null` 则不启用)
 
 - 单位: 秒
 
@@ -258,7 +250,7 @@ NTP 服务器地址，用于获取网络时间。
 
 ### 默认值
 
-`None`
+`null`
 
 ---
 
