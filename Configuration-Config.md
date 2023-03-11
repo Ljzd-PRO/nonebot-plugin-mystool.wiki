@@ -1,6 +1,6 @@
 # ⚙️ 全局配置 `class Config`
 
-在 nonebot 目录下 `data/nonebot-plugin-mystool/pluginConfig.json` 中更改
+在 nonebot 目录下 `data/nonebot-plugin-mystool/config.json` 中更改
 
 ---
 
@@ -99,10 +99,8 @@
 
 日志开头字符串(若为 `""` 空字符串则不启用)。
 
-**~~只有把插件放进 plugins 目录手动加载时才需要设置~~** \
-~~因为插件于 plugins 目录加载时，输出的日志不会有插件名称的标记，容易与其他插件的日志混淆~~
-
-**似乎从 nonebot2 哪个版本开始已经修复了，如果你用的是最新版 nonebot2，则不需要更改此设置**
+**只有把插件放进 plugins 目录手动加载时才需要设置** \
+因为插件于 plugins 目录加载时，输出的日志不会有插件名称的标记，容易与其他插件的日志混淆
 
 如果要使用本项设置的话，一个样例是 `"mysTool: "`
 
@@ -152,8 +150,7 @@ PATH = ROOT_PATH / "data" / "nonebot-plugin-mystool"
 
 ### 说明
 
-单个日志文件的记录时长(需要按照格式设置)。  
-超出时间后将会自动创建新的日志文件。
+日志保留时长(需要按照格式设置)。
 
 与上一项配置有关。
 
@@ -290,20 +287,6 @@ https://github.com/adobe-fonts/source-han-sans
 ### 默认值
 
 `"00:30"`
-
----
-
-##  RESIN_CHECK_INTERVAL
-
-### 说明
-
-每次检查原神便笺间隔
-
-- 单位: 分钟
-
-### 默认值
-
-`60`
 
 ---
 
