@@ -1,6 +1,6 @@
 # 📲 网络请求设备信息 `deviceConfig`
 
-在 nonebot 目录下 `data/nonebot-plugin-mystool/config.json` 中更改
+在 nonebot 目录下 `data/nonebot-plugin-mystool/pluginConfig.json` 中更改
 
 ---
 
