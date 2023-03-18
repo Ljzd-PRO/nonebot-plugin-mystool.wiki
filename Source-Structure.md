@@ -4,9 +4,13 @@
 
 ### `config.json`
 
+### `config_0.2.4_up.json`
+
 订阅配置，包含各版本的可用配置
 
-（由于 `X_RPC_APP_VERSION`、SALT 之类的配置项有时需要变更，因此加入自动获取在线配置的功能，而不用每次都为此发布版本更新）
+由于 `X_RPC_APP_VERSION`、SALT 之类的配置项有时需要变更，因此加入自动获取在线配置的功能，而不用每次都为此发布版本更新或手动修改配置
+
+`config_0.2.4_up.json` 为 [🔗 v0.2.4](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/releases/tag/v0.2.4) 及以上版本的配置
 
 ## Python 源码
 
