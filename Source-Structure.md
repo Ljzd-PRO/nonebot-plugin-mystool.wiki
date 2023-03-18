@@ -52,7 +52,7 @@
 
 ### `login.py`
 
-米游社账号绑定相关以及其 nonebot 命令实现
+米游社账号绑定、导出Cookies相关以及其 nonebot 命令实现
 
 ### `mybMission.py`
 
@@ -60,7 +60,7 @@
 
 ### `setting.py`
 
-插件设置相关，包含设置命令的 nonebot 命令实现
+用户设置相关，包含设置命令的 nonebot 命令实现
 
 ### `timing.py`
 
