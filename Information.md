@@ -14,6 +14,8 @@
 
 ### 📊 [原神实时便笺(树脂、洞天等信息)](Information-GenshinStatus)
 
+### 💾 [导出账号Cookies数据](Information-OutputCookies)
+
 ### 📖 [获取帮助信息](Information-Helper)
 
 ### ⚙️ [用户设置](Information-Setting)
