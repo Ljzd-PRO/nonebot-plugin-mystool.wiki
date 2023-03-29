@@ -26,16 +26,29 @@
 #### 增加兑换计划
 
 ```
-/兑换 + <商品ID>
+/兑换{COMMAND_SEP}+ <商品ID>
 ```
+例如 `/兑换.+ 2023123456`
 
 #### 删除兑换计划
 
 ```
-/兑换 - <商品ID>
+/兑换{COMMAND_SEP}- <商品ID>
 ```
+例如 `/兑换.- 2023123456`
 
 > ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
+
+
+其中 `{COMMAND_SEP}` 是 NoneBot 全局配置中的命令分隔符，可配置多个分隔符，默认只有 `.`
+
+> 🔗 NoneBot2 相关说明文档 - [Command Start 和 Command Separator](https://v2.nonebot.dev/docs/appendices/config#command-start-和-command-separator)
+
+例如配置了如下命令分隔符
+```env
+COMMAND_SEP=[".", " "]
+```
+那么用法还可以是 `/兑换 + 2023123456`
 
 使用新增兑换计划的命令后，插件将在后台获取商品信息和兑换时间，并设置兑换的定时任务。
 
