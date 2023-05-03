@@ -5,8 +5,8 @@
 ## 1. 部署 NoneBot2 机器人
 
 📖 查阅官方文档:
-- https://v2.nonebot.dev/docs/start/installation
-- https://v2.nonebot.dev/docs/tutorial/create-project
+- https://v2.nonebot.dev
+- https://v2.nonebot.dev/docs/quick-start
 
 ## 2. 部署 go-cqhttp
 
