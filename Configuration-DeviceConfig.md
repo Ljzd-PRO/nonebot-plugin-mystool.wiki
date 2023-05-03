@@ -13,4 +13,4 @@
 - `X_RPC_DEVICE_MODEL_PC`
 - `X_RPC_DEVICE_MODEL_ANDROID`
 
-一般**不建议更改**本类设置，会影响各项功能，具体说明请看 [🔗源码](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/blob/v0.2.3/src/nonebot_plugin_mystool/config.py) 注释。
+一般**不建议更改**本类设置，会影响各项功能，具体说明请看 [🔗源码](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/blob/v0.2.7/src/nonebot_plugin_mystool/config.py) 注释。
