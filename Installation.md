@@ -7,6 +7,7 @@
 📖 查阅官方文档:
 - https://v2.nonebot.dev
 - https://v2.nonebot.dev/docs/quick-start
+- https://v2.nonebot.dev/docs/tutorial/application
 
 ## 2. 部署 go-cqhttp
 
