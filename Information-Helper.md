@@ -9,7 +9,7 @@
 ```
 > `[功能名]` 是可选参数
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#commandstart)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
 
 你可以直接使用 `/帮助` 获取全部命令说明 \
 或者使用例如 `/帮助 登录` 的命令获取指定功能的详细说明

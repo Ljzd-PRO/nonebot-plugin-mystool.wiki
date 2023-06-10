@@ -10,7 +10,7 @@
 /任务
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#commandstart)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
 
 立即执行米游币任务。使用命令后，机器人将会在后台为你绑定的每个账户执行任务。
 

@@ -12,7 +12,7 @@
 /登录
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#commandstart)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
 
 使用命令后，机器人将会指引你进行登录
 
