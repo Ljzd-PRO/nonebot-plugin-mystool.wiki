@@ -7,3 +7,5 @@
 ### 📂 [商品信息图片生成](Configuration-GoodListImage)
 
 ### 📲 [网络请求设备信息](Configuration-DeviceConfig)
+
+### 🌐 [生成Headers中的DS所需Salt设置](Configuration-SaltConfig)

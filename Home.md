@@ -1,6 +1,6 @@
 # mysTool 插件 - Wiki 文档
 
-**版本 v0.2.8**
+**版本 v1.0.0-beta.1**
 
 ## 功能和特性
 
@@ -18,7 +18,7 @@
 /帮助
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#commandstart)
 
 ## PyPI 项目链接
 

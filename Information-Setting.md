@@ -2,8 +2,6 @@
 
 可通过命令设置是否开启通知、是否自动执行每日任务、设备平台、频道任务。
 
-为了保护用户隐私，该功能无法在群聊中使用
-
 ## 插件命令
 
 ### 获取设置总览
@@ -12,7 +10,7 @@
 /设置
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#commandstart)
 
 使用命令后，你将收到设置功能的使用说明。
 
@@ -22,7 +20,7 @@
 /账号设置
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#commandstart)
 
 使用命令后，机器人将询问你要对你绑定的哪个账户进行设置。
 
@@ -45,7 +43,7 @@
 /通知设置
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#commandstart)
 
 使用命令后，你将可以开启或关闭通知。
 

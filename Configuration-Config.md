@@ -1,10 +1,12 @@
-# ⚙️ 全局配置 `class Config`
+# ⚙️ 全局配置 `class Preference`
 
-在 nonebot 目录下 `data/nonebot-plugin-mystool/pluginConfig.json` 中更改
+在 nonebot 目录下 `data/nonebot-plugin-mystool/plugin_data.json` 中的 `preference` 更改
+
+**v1.0.0 之前的插件配置文件为 `pluginConfig.json`，与 v1.0.0 之后的版本不兼容**
 
 ---
 
-## ENCODING
+## encoding
 
 ### 说明
 
@@ -18,7 +20,7 @@
 
 ---
 
-## MAX_USER
+## max_user
 
 ### 说明
 
@@ -32,7 +34,7 @@
 
 ---
 
-## ADD_FRIEND_ACCEPT
+## add_friend_accept
 
 ### 说明
 
@@ -44,7 +46,7 @@
 
 ---
 
-## ADD_FRIEND_WELCOME
+## add_friend_welcome
 
 ### 说明
 
@@ -56,7 +58,7 @@
 
 ---
 
-## COMMAND_START
+## command_start
 
 ### 说明
 
@@ -75,7 +77,7 @@
 
 ---
 
-## PLUGIN_NAME
+## plugin_name
 
 ### 说明
 
@@ -93,7 +95,7 @@
 
 ---
 
-## LOG_HEAD
+## log_head
 
 ### 说明
 
@@ -112,13 +114,13 @@
 
 ---
 
-## LOG_SAVE
+## enable_log_output
 
 ### 说明
 
 是否输出日志到文件。
 
-**若插件于 plugins 目录加载时，需要设置 [📃LOG_HEAD](#LOG_HEAD) 才能筛选出本插件的日志并保存**
+**若插件于 plugins 目录加载时，需要设置 [📃log_head](#loghead) 才能筛选出本插件的日志并保存**
 
 开启可以方便以后出错了排查问题 \
 关闭也问题不大
@@ -129,11 +131,11 @@
 
 ---
 
-## LOG_PATH
+## log_path
 
 ### 说明
 
-日志保存路径。
+日志保存路径，默认在机器人根目录下的 `data/nonebot-plugin-mystool` 里。
 
 ### 默认值
 
@@ -142,13 +144,16 @@
 `PATH` 定义:
 
 ```python
-# ROOT_PATH 为机器人根目录
+from pathlib import Path
+
+ROOT_PATH = Path(__name__).parent.absolute()
+'''NoneBot2 机器人根目录'''
 PATH = ROOT_PATH / "data" / "nonebot-plugin-mystool"
 ```
 
 ---
 
-## LOG_ROTATION
+## log_rotation
 
 ### 说明
 
@@ -160,7 +165,10 @@ PATH = ROOT_PATH / "data" / "nonebot-plugin-mystool"
 - 格式要求(数据类型):
 
 ```python
-Union[str, int, datetime.time, datetime.timedelta, loguru.RotationFunction]
+import datetime
+from typing import Union
+
+log_rotation: Union[str, int, datetime.time, datetime.timedelta]
 ```
 
 如果你不了解以上格式信息，可以直接效仿默认值来写。
@@ -175,7 +183,7 @@ Union[str, int, datetime.time, datetime.timedelta, loguru.RotationFunction]
 
 ---
 
-## NTP_SERVER
+## ntp_server
 
 ### 说明
 
@@ -191,7 +199,7 @@ NTP 服务器地址，用于获取网络时间。
 
 ---
 
-## MAX_RETRY_TIMES
+## max_retry_times
 
 ### 说明
 
@@ -209,7 +217,7 @@ NTP 服务器地址，用于获取网络时间。
 
 ---
 
-## SLEEP_TIME
+## sleep_time
 
 ### 说明
 
@@ -225,7 +233,7 @@ NTP 服务器地址，用于获取网络时间。
 
 ---
 
-## SLEEP_TIME_RETRY
+## retry_interval
 
 ### 说明
 
@@ -241,7 +249,7 @@ NTP 服务器地址，用于获取网络时间。
 
 ---
 
-## TIME_OUT
+## timeout
 
 ### 说明
 
@@ -261,7 +269,7 @@ NTP 服务器地址，用于获取网络时间。
 
 ---
 
-## GITHUB_PROXY
+## github_proxy
 
 ### 说明
 
@@ -279,7 +287,7 @@ https://github.com/adobe-fonts/source-han-sans
 
 ---
 
-## SIGN_TIME
+## plan_time
 
 ### 说明
 
@@ -293,7 +301,7 @@ https://github.com/adobe-fonts/source-han-sans
 
 ---
 
-##  RESIN_CHECK_INTERVAL
+##  resin_interval
 
 ### 说明
 
@@ -307,7 +315,7 @@ https://github.com/adobe-fonts/source-han-sans
 
 ---
 
-## EXCHANGE_THREAD
+## exchange_thread_count
 
 ### 说明
 
@@ -320,53 +328,3 @@ https://github.com/adobe-fonts/source-han-sans
 ### 默认值
 
 `3`
-
----
-
-**⬇️ 以下是 DS salt 设置 ⬇️**
-
----
-
-## SALT_IOS
-
-### 说明
-
-生成 iOS 设备的网络请求 Headers 中 DS 所需的 salt。
-
-**只有米哈游 salt 变动时需要更改。**
-
-### 默认值
-
-`"YVEIkzDFNHLeKXLxzqCA9TzxCpWwbIbk"`
-
----
-
-## SALT_ANDROID
-
-### 说明
-
-生成安卓设备的网络请求 Headers 中 DS 所需的 salt。
-
-**只有米哈游 salt 变动时需要更改。**
-
-**一般不需要更改。**
-
-### 默认值
-
-`"n0KjuIrKgLHh08LWSCYP0WXlVXaYvV64"`
-
----
-
-## SALT_ANDROID_NEW
-
-### 说明
-
-传入 content 和 url 参数生成安卓设备的网络请求 Headers 中 DS 所需的 salt。
-
-**只有米哈游 salt 变动时需要更改。**
-
-**一般不需要更改。**
-
-### 默认值
-
-`"t0qEgfub6cvueAPgR5m9aQWWVciEer7v"`
