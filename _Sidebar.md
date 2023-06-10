@@ -19,6 +19,7 @@
 [⚙️全局](Configuration-Config)<br>
 [📂商品信息图片生成](Configuration-GoodListImage)<br>
 [📲网络请求设备信息](Configuration-DeviceConfig)<br>
+[🌐生成Headers中的DS所需Salt设置](Configuration-SaltConfig)<br>
 
 **源码说明**<br>
 [📃️代码结构](Source-Structure)<br>

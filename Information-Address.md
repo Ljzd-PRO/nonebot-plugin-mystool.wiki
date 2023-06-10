@@ -12,7 +12,7 @@
 /地址
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#commandstart)
 
 使用命令后，机器人将会指引设置收货地址
 
