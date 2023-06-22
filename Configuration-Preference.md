@@ -1,4 +1,4 @@
-# ⚙️ 全局配置 `class Preference`
+# ⚙️ 插件偏好设置 `class Preference`
 
 在 nonebot 目录下 `data/nonebot-plugin-mystool/plugin_data.json` 中的 `preference` 更改
 
@@ -330,3 +330,37 @@ https://github.com/adobe-fonts/source-han-sans
 ### 默认值
 
 `3`
+
+---
+
+## geetest_url
+
+### 说明
+
+极验 Geetest 人机验证打码平台接口URL地址，用于绕过游戏签到可能遇到的人机验证。
+
+接口应当符合以下规范：
+
+- 请求方式：`POST`
+- 请求数据类型：`JSON`
+- 请求数据格式：
+    ```json
+    {
+        "gt": "[极验人机验证任务 gt 数据]",
+        "challenge": "[极验人机验证任务 challenge 数据]",
+    }
+    ```
+- 返回数据类型：`JSON`
+- 返回数据格式：
+    ```json
+    {
+        "data": {
+            "result": "fail/...",
+            "validate": "[极验验证返回的 validate 数据]"
+        }
+    }
+    ```
+
+### 默认值
+
+无，为可选项。
