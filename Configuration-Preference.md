@@ -347,7 +347,7 @@ https://github.com/adobe-fonts/source-han-sans
     ```json
     {
         "gt": "[极验人机验证任务 gt 数据]",
-        "challenge": "[极验人机验证任务 challenge 数据]",
+        "challenge": "[极验人机验证任务 challenge 数据]"
     }
     ```
 - 返回数据类型：`JSON`

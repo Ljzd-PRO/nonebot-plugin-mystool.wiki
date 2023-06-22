@@ -2,7 +2,7 @@
 
 本页包含插件各项配置的说明
 
-### ⚙️ [全局配置](Configuration-Config)
+### ⚙️ [插件偏好设置](Configuration-Preference)
 
 ### 📂 [商品信息图片生成](Configuration-GoodListImage)
 

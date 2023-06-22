@@ -10,13 +10,13 @@
 [🛒商品兑换](Information-Exchange)<br>
 [📦设置收货地址](Information-Address)<br>
 [📊原神实时便笺(树脂、洞天等信息)](Information-GenshinStatus)<br>
-[💾导出账号Cookies数据](Information-OutputCookies)<br>
+[🍪导出账号Cookies数据](Information-OutputCookies)<br>
 
 [📖获取帮助信息](Information-Helper)<br>
 [⚙️用户设置](Information-Setting)<br>
 
 **插件配置**<br>
-[⚙️全局](Configuration-Config)<br>
+[⚙️全局](Configuration-Preference)<br>
 [📂商品信息图片生成](Configuration-GoodListImage)<br>
 [📲网络请求设备信息](Configuration-DeviceConfig)<br>
 [🌐生成Headers中的DS所需Salt设置](Configuration-SaltConfig)<br>
