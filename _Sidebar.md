@@ -16,7 +16,7 @@
 [⚙️用户设置](Information-Setting)<br>
 
 **插件配置**<br>
-[⚙️全局](Configuration-Preference)<br>
+[⚙️插件偏好设置](Configuration-Preference)<br>
 [📂商品信息图片生成](Configuration-GoodListImage)<br>
 [📲网络请求设备信息](Configuration-DeviceConfig)<br>
 [🌐生成Headers中的DS所需Salt设置](Configuration-SaltConfig)<br>
