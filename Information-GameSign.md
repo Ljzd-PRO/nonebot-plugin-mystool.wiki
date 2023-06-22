@@ -12,14 +12,15 @@
 /签到
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Config#command_start)
+> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
 
 立即执行米游社游戏签到。使用命令后，机器人将会在后台为你绑定的每个账户的所有游戏账号执行签到。
 
 随后，你将收到执行结果。
 
 > ⚠️ 注意 目前游戏签到失败概率较大，可能遇到滑动验证码阻拦 \
-> 如果失败请使用 [📃账号设置](Information-Setting#对绑定的某个米哈游账户进行设置) 的命令更改设备平台设置，若仍失败建议手动前往 App 签到
+> 如果失败请使用 [📃账号设置](Information-Setting#对绑定的某个米哈游账户进行设置) 的命令更改设备平台设置  
+> 或者设置插件偏好设置 [📃geetest_url](Configuration-Preference#geetest_url) 为一个第三方极验人机验证打码平台接口，以绕过人机验证
 
 ## 演示
 
