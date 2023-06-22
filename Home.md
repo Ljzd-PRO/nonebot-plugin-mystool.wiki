@@ -26,4 +26,4 @@
 
 ## 项目计划
 
-**🔗 https://github.com/Ljzd-PRO/nonebot-plugin-mystool/labels/enhancement**
+**🔗 https://github.com/users/Ljzd-PRO/projects/6**
