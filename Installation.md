@@ -117,21 +117,12 @@ nb plugin uninstall nonebot-plugin-mystool
 
 ##### 2. 修改机器人目录的 `pyproject.toml` 文件  
 
-设置好 `[tool.nonebot] plugin_dirs`，如果默认已经指定了目录，可跳过此步骤
-
+设置好 `[tool.nonebot] plugin_dirs`，如果默认已经指定了目录，可跳过此步骤  
+在 `[tool.nonebot] plugins` 中删除 `"nonebot_plugin_mystool"`（如果存在的话）
 ```toml
 # toml
 [tool.nonebot]
 plugins = []
-plugin_dirs = ["src/plugins"]
-```
-
-在 `[tool.nonebot] plugins` 中添加 `"nonebot_plugin_mystool"`
-
-```toml
-# toml
-[tool.nonebot]
-plugins = ["nonebot_plugin_mystool"]
 plugin_dirs = ["src/plugins"]
 ```
 
@@ -143,23 +134,7 @@ plugin_dirs = ["src/plugins"]
 
 #### 卸载
 
-1. 撤销安装操作的第 2 步，即在机器人目录的 `pyproject.toml` 文件中删除 `"nonebot_plugin_mystool"`，并保存  
-    修改机器人目录的 `pyproject.toml` 文件
-
-    ```toml
-    # toml
-    [tool.nonebot]
-    plugins = ["nonebot_plugin_mystool"]
-    ```
-
-    ⬇️ 在 `[tool.nonebot] plugins` 中删除 `"nonebot_plugin_mystool"` ⬇️
-    
-    ```toml
-    # toml
-    [tool.nonebot]
-    plugins = []
-    ```
-2. 删除机器人工作目录下的 `src/plugins/nonebot_plugin_mystool` 目录
+删除机器人工作目录下的 `src/plugins/nonebot_plugin_mystool` 目录
 
 ## 6. 启动机器人
 
