@@ -343,13 +343,7 @@ https://github.com/adobe-fonts/source-han-sans
 
 - 请求方式：`POST`
 - 请求数据类型：`JSON`
-- 请求数据格式：
-    ```json
-    {
-        "gt": "[极验人机验证任务 gt 数据]",
-        "challenge": "[极验人机验证任务 challenge 数据]"
-    }
-    ```
+- 请求数据格式：参考 [📃geetest_json](#geetestjson)
 - 返回数据类型：`JSON`
 - 返回数据格式：
     ```json
@@ -364,3 +358,38 @@ https://github.com/adobe-fonts/source-han-sans
 ### 默认值
 
 无，为可选项。
+
+---
+
+## geetest_json
+
+### 说明
+
+可选。极验 Geetest 人机验证打码平台接口请求发出的 JSON 模板，与 [📃geetest_url](#geetesturl) 相对应。
+
+JSON 模板中的 `{gt}` 和 `{challenge}` 为占位符，在发出网络请求时将会被替换为极验人机验证任务的 gt 和 challenge 数据。
+
+### 默认值
+
+```json
+{
+  "gt": "{gt}",
+  "challenge": "{challenge}"
+}
+```
+
+---
+
+## override_device_and_salt
+
+### 说明
+
+可选。是否读取插件数据文件中的 device_config 设备配置 和 salt_config 配置而不是默认配置
+
+一般情况不建议开启
+
+具体使用方法请参考 [📃DeviceConfig](Configuration-DeviceConfig) 和 [📃SaltConfig](Configuration-SaltConfig)
+
+### 默认值
+
+`false`
