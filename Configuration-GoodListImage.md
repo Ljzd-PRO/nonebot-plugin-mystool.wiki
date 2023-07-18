@@ -5,7 +5,7 @@
 ---
 
 除了 `FONT_PATH` \
-一般不需要更改本类设置，具体说明请看 [🔗源码](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/blob/v1.0.0-beta.1/src/nonebot_plugin_mystool/plugin_data.py) 注释。
+一般不需要更改本类设置，具体说明请看 [🔗源码](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/blob/v1.1.0/src/nonebot_plugin_mystool/plugin_data.py) 注释。
 
 在缺少字体的时候插件从 GitHub 下载开源字体 \
 Source Han Sans 思源黑体 \
