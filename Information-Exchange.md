@@ -91,3 +91,6 @@ COMMAND_SEP=[".", " "]
 使用后，插件将在后台即刻生成商品信息图片。
 
 如果运行 NoneBot2 的机器性能较弱，生成图片可能需要比较长的时间。
+
+若生成图片失败，可尝试关闭插件配置项 `GoodListImageConfig`.`MULTI_PROCESS`
+> [`MULTI_PROCESS`](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/wiki/Configuration-GoodListImage#multi_process)
