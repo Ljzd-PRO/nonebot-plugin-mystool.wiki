@@ -7,7 +7,7 @@
 ## 插件命令
 
 ```
-/便笺
+/原神便笺
 ```
 
 > ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
