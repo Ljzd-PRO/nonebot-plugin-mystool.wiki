@@ -85,7 +85,9 @@
     QQGUILD_IS_SANDBOX=false
     DRIVER=~httpx+~websockets
     ```
-    > 📖 参考官方文档：[QQGuild - 配置](https://github.com/nonebot/adapter-qqguild#%E9%85%8D%E7%BD%AE)
+    > 📖 参考官方文档：
+    > - [NoneBot2 - .env 文件](https://nonebot.dev/docs/appendices/config#env-%E6%96%87%E4%BB%B6)
+    > - [QQGuild - 配置](https://github.com/nonebot/adapter-qqguild#%E9%85%8D%E7%BD%AE)
 
 ## 4. 安装本插件
 
