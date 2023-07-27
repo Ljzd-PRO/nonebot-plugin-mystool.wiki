@@ -4,19 +4,89 @@
 
 ## 1. 部署 NoneBot2 机器人
 
-📖 查阅官方文档:
-- https://v2.nonebot.dev
-- https://v2.nonebot.dev/docs/quick-start
+📖 查阅官方文档：[NoneBot2 - 快速上手](https://v2.nonebot.dev/docs/quick-start)
 
-## 2. 部署 go-cqhttp
+## 2. 安装适配器并配置连接
 
-📖 查阅官方文档: https://docs.go-cqhttp.org/guide/quick_start.html#基础教程
+你可以在 **OneBot V11**（QQ聊天） 和 **QQGuild**（QQ频道） 适配器中进行选择
 
-## 3. 安装 OneBot V11 协议适配器 以及配置连接
+可以只安装一个或者全部安装
 
-📖 查阅官方文档:
-- https://onebot.adapters.nonebot.dev/docs/guide/installation
-- https://onebot.adapters.nonebot.dev/docs/guide/setup
+### OneBot V11 适配器
+
+1. 通过脚手架安装
+    ```bash
+    nb adapter install nonebot-adapter-onebot
+    ```
+    > 📖 参考官方文档：[OneBot V11 - 安装 NoneBot OneBot 适配器](https://onebot.adapters.nonebot.dev/docs/guide/installation/#%E5%AE%89%E8%A3%85-nonebot-onebot-%E9%80%82%E9%85%8D%E5%99%A8)
+
+2. 安装 go-cqhttp  
+    go-cqhttp 的具体配置将在下一步完成
+    > 📖 查阅官方文档：[go-cqhttp - 基础教程](https://docs.go-cqhttp.org/guide/quick_start.html#基础教程)
+
+3. 配置连接
+    1. 在一个目录下运行 go-cqhttp，go-cqhttp 将会在该目录下生成配置文件和设备文件等
+        ```bash
+        go-cqhttp
+        ```
+       
+    2. 编辑 go-cqhttp 配置文件 `config.yml`  
+        - 像下面那样修改 `servers.ws-reverse.universal` 为 OneBot V11 上报地址  
+        - 你不必使用这里的 `18080` 端口号，可以选择其他的端口号
+        ```yaml
+        servers:
+          - ws-reverse:
+            universal: ws://127.0.0.1:18080/onebot/v11/
+        ```
+        > 📖 参考官方文档：[OneBot V11 - 配置连接](https://onebot.adapters.nonebot.dev/docs/guide/setup)
+
+   3. 编辑 NoneBot 基础配置文件  
+        - 修改或加入以下配置项
+        - 其中 `HOST` 为上一步的上报地址中的主机名，`PORT` 端口号
+        ```dotenv
+        # HOST 默认为 127.0.0.1
+        HOST=127.0.0.1
+        PORT=18080
+        ```
+        > 📖 参考官方文档：
+        > - [NoneBot2 - .env 文件](https://nonebot.dev/docs/appendices/config#env-%E6%96%87%E4%BB%B6)
+        > - [OneBot V11 - 配置连接](https://onebot.adapters.nonebot.dev/docs/guide/setup)
+
+### QQGuild 适配器
+
+1. 如果你还没有创建过QQ频道机器人，请前往 [QQ 开放平台](https://q.qq.com/) 创建一个机器人  
+    并获取机器人的 **开发者ID `token`** 和 **机器人令牌 `secret`**，用于下面的 QQGuild 配置
+    > 📖 参考官方文档：[QQ 开放平台 - QQ 机器人](https://bot.q.qq.com/wiki/)
+
+2. 通过脚手架安装
+    ```bash
+    nb adapter install nonebot-adapter-qqguild
+    ```
+    > 📖 参考官方文档：[OneBot V11 - 安装 NoneBot OneBot 适配器](https://onebot.adapters.nonebot.dev/docs/guide/installation/#%E5%AE%89%E8%A3%85-nonebot-onebot-%E9%80%82%E9%85%8D%E5%99%A8)
+
+3. 编辑 NoneBot 基础配置文件，设置 QQGuild 的机器人帐号等
+    - ⚠️ 注意：配置项 `QQGUILD_BOTS` 中 `intent.direct_message` 需要设置为 `true`  
+        以开启 QQGuild 适配器的私聊消息处理
+    - 例如修改为下面的配置
+    ```dotenv
+    QQGUILD_BOTS='
+    [ 
+      { 
+        "id": "114514",
+        "token": "xxxxxxxxxxxxxxx",
+        "secret": "XXXXXXXXXXXXXX",
+        "intent": {
+          "guild_messages": true,
+          "at_messages": true,
+          "direct_message": true
+        }
+      }
+    ]
+    '
+    QQGUILD_IS_SANDBOX=false
+    DRIVER=~httpx+~websockets
+    ```
+    > 📖 参考官方文档：[QQGuild - 配置](https://github.com/nonebot/adapter-qqguild#%E9%85%8D%E7%BD%AE)
 
 ## 4. 安装本插件
 
@@ -42,13 +112,19 @@ nb plugin uninstall nonebot-plugin-mystool
 
 #### 安装
 
-1. 终端使用命令
+1. 如果设置了虚拟环境，请先激活虚拟环境
+    ```bash
+    # Linux / macOS
+    source .venv/bin/activate
+    ```
+
+2. 终端使用命令
 
     ```bash
     pip install nonebot-plugin-mystool
     ```
 
-2. 修改机器人目录的 `pyproject.toml` 文件
+3. 修改机器人目录的 `pyproject.toml` 文件
 
     ```toml
     # ...
@@ -70,13 +146,19 @@ nb plugin uninstall nonebot-plugin-mystool
 
 #### 卸载
 
-1. 终端使用命令
+1. 如果设置了虚拟环境，请先激活虚拟环境
+    ```bash
+    # Linux / macOS
+    source .venv/bin/activate
+    ```
+
+2. 终端使用命令
 
     ```bash
     pip uninstall nonebot-plugin-mystool
     ```
 
-2. 修改机器人目录的 `pyproject.toml` 文件
+3. 修改机器人目录的 `pyproject.toml` 文件
 
     ```toml
     # toml
@@ -138,8 +220,14 @@ plugin_dirs = ["src/plugins"]
 
 ## 6. 启动机器人
 
-在机器人工作目录下，执行
+- 在机器人工作目录下，执行
 
-```bash
-nb run
-```
+    ```bash
+    nb run
+    ```
+
+- 如果你使用了 OneBot V11 + go-cqhttp，还需要启动 go-cqhttp
+
+    ```bash
+    go-cqhttp
+    ```
