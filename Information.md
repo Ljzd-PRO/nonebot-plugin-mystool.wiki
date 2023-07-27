@@ -14,9 +14,13 @@
 
 ### 📊 [原神实时便笺(树脂、洞天等信息)](Information-GenshinStatus)
 
+---
+
 ### 🍪 [导出账号Cookies数据](Information-OutputCookies)
 
 ### 🖇️ [用户数据绑定关联](Information-UserBind)
+
+### 📨 [主动私信响应](Information-DirectMsgRespond)
 
 ### 📖 [获取帮助信息](Information-Helper)
 

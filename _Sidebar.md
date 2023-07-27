@@ -11,9 +11,10 @@
 [📦设置收货地址](Information-Address)<br>
 [📊原神实时便笺(树脂、洞天等信息)](Information-GenshinStatus)<br>
 [📊星穹铁道实时便笺(开拓力、每日实训等信息)](Information-StarRailStatus)<br>
+
 [🍪导出账号Cookies数据](Information-OutputCookies)<br>
 [🖇️用户数据绑定关联](Information-UserBind)<br>
-
+[📨主动私信响应](Information-DirectMsgRespond)<br>
 [📖获取帮助信息](Information-Helper)<br>
 [⚙️用户设置](Information-Setting)<br>
 
