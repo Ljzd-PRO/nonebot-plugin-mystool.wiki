@@ -62,7 +62,6 @@
     ```bash
     nb adapter install nonebot-adapter-qqguild
     ```
-    > 📖 参考官方文档：[OneBot V11 - 安装 NoneBot OneBot 适配器](https://onebot.adapters.nonebot.dev/docs/guide/installation/#%E5%AE%89%E8%A3%85-nonebot-onebot-%E9%80%82%E9%85%8D%E5%99%A8)
 
 3. 编辑 NoneBot 基础配置文件，设置 QQGuild 的机器人帐号等
     - ⚠️ 注意：配置项 `QQGUILD_BOTS` 中 `intent.direct_message` 需要设置为 `true`  
@@ -86,7 +85,9 @@
     QQGUILD_IS_SANDBOX=false
     DRIVER=~httpx+~websockets
     ```
-    > 📖 参考官方文档：[QQGuild - 配置](https://github.com/nonebot/adapter-qqguild#%E9%85%8D%E7%BD%AE)
+    > 📖 参考官方文档：
+    > - [NoneBot2 - .env 文件](https://nonebot.dev/docs/appendices/config#env-%E6%96%87%E4%BB%B6)
+    > - [QQGuild - 配置](https://github.com/nonebot/adapter-qqguild#%E9%85%8D%E7%BD%AE)
 
 ## 4. 安装本插件
 
