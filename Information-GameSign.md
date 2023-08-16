@@ -23,5 +23,5 @@
 > 或者设置插件偏好设置 [📃geetest_url](Configuration-Preference#geetest_url) 为一个第三方极验人机验证打码平台接口，以绕过人机验证
 
 ## 演示
-
+_旧版本的演示_
 ![Wiki-Information-gameSign](https://user-images.githubusercontent.com/63289359/187539167-12674a58-29ce-41f9-a4f9-3e940c2481ac.JPG)
