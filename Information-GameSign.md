@@ -18,9 +18,8 @@
 
 随后，你将收到执行结果。
 
-> ⚠️ 注意 目前游戏签到失败概率较大，可能遇到滑动验证码阻拦 \
-> 如果失败请使用 [📃账号设置](Information-Setting#对绑定的某个米哈游账户进行设置) 的命令更改设备平台设置  
-> 或者设置插件偏好设置 [📃geetest_url](Configuration-Preference#geetest_url) 为一个第三方极验人机验证打码平台接口，以绕过人机验证
+如果经常遇到人机验证导致签到失败，  \
+可设置插件偏好设置 [📃geetest_url](Configuration-Preference#geetest_url) 为一个**第三方极验人机验证打码平台**接口，以绕过人机验证
 
 ## 演示
 _旧版本的演示_
