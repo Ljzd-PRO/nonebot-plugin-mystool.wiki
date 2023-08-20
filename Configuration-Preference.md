@@ -185,19 +185,11 @@ log_rotation: Union[str, int, datetime.time, datetime.timedelta]
 
 ---
 
-## ntp_server
+## ~~ntp_server~~
 
 ### 说明
 
-NTP 服务器地址，用于获取网络时间。
-
-获取网络时间是为了校准时间，防止因为时间误差导致米游币商品兑换失败。
-
-**一般不需要更改。**
-
-### 默认值
-
-`"ntp.aliyun.com"`
+**已弃用**
 
 ---
 
@@ -206,6 +198,8 @@ NTP 服务器地址，用于获取网络时间。
 ### 说明
 
 网络请求失败后最多重试次数。
+
+需要注意，如果你配置了[**人机验证打码平台**](#geetest_url)，该项设置的值必须**大于等于 `2`**
 
 **一般不需要更改。**
 
@@ -343,7 +337,7 @@ https://github.com/adobe-fonts/source-han-sans
 
 - 请求方式：`POST`
 - 请求数据类型：`JSON`
-- 请求数据格式：参考 [📃geetest_json](#geetestjson)
+- 请求数据格式：参考 [📃geetest_json](#geetest_json)
 - 返回数据类型：`JSON`
 - 返回数据格式：
     ```json
@@ -365,7 +359,7 @@ https://github.com/adobe-fonts/source-han-sans
 
 ### 说明
 
-可选。极验 Geetest 人机验证打码平台接口请求发出的 JSON 模板，与 [📃geetest_url](#geetesturl) 相对应。
+可选。极验 Geetest 人机验证打码平台接口请求发出的 JSON 模板，与 [📃geetest_url](#geetest_url) 相对应。
 
 JSON 模板中的 `{gt}` 和 `{challenge}` 为占位符，在发出网络请求时将会被替换为极验人机验证任务的 gt 和 challenge 数据。
 
