@@ -359,6 +359,8 @@ https://github.com/adobe-fonts/source-han-sans
 
 ### 说明
 
+- 类型为 `string`
+
 极验 Geetest 人机验证打码平台接口URL地址，用于绕过游戏签到可能遇到的人机验证。
 
 接口应当符合以下规范：
@@ -376,6 +378,30 @@ https://github.com/adobe-fonts/source-han-sans
         }
     }
     ```
+
+### 默认值
+
+无，为可选项。
+
+---
+
+## geetest_params
+
+### 说明
+
+- 类型为 `object`
+
+极验 Geetest 人机验证打码平台接口URL参数，可根据你使用的平台API文档，在此处配置API密钥等。
+
+例如：
+```json
+{
+  "user_id": "myUserIDXXX",
+  "token": "myUserTokenXXX"
+}
+```
+实际发出的人机验证请求URL：
+`https://example.com/api/geetest?user_id=myUserIDXXX&token=myUserTokenXXX`
 
 ### 默认值
 
@@ -415,3 +441,57 @@ JSON 模板中的 `{gt}` 和 `{challenge}` 为占位符，在发出网络请求�
 ### 默认值
 
 `false`
+
+---
+
+## enable_blacklist
+
+### 说明
+
+是否启用用户黑名单，启用后将禁止 [📃blacklist_path](#blacklist_path) 内的用户进行登录操作。
+
+### 默认值
+
+`false`
+
+---
+
+## blacklist_path
+
+### 说明
+
+用户黑名单目录，文件格式为TXT文本格式。  \
+每行填写一个用户ID（可以是QQ号也可以是QQ频道用户ID）  \
+**可随时进行修改**，不需要重启NoneBot机器人即可生效  \
+默认不会创建该文本文件，需要手动进行创建。
+
+### 默认值
+
+`data/nonebot-plugin-mystool/blacklist.txt`
+
+---
+
+## enable_whitelist
+
+### 说明
+
+是否启用用户白名单，启用后只有 [📃whitelist_path](#whitelist_path) 内的用户可进行登录操作。
+
+### 默认值
+
+`false`
+
+---
+
+## whitelist_path
+
+### 说明
+
+用户白名单目录，文件格式为TXT文本格式。  \
+每行填写一个用户ID（可以是QQ号也可以是QQ频道用户ID）  \
+**可随时进行修改**，不需要重启NoneBot机器人即可生效  \
+默认不会创建该文本文件，需要手动进行创建。
+
+### 默认值
+
+`data/nonebot-plugin-mystool/whitelist.txt`
