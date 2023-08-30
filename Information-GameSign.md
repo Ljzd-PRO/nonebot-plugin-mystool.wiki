@@ -18,8 +18,8 @@
 
 随后，你将收到执行结果。
 
-如果经常遇到人机验证导致签到失败，  \
-可设置插件偏好设置 [📃geetest_url](Configuration-Preference#geetest_url) 为一个**第三方极验人机验证打码平台**接口，以绕过人机验证
+> 如果经常遇到人机验证导致签到失败，  \
+> 可设置插件偏好设置 [📃geetest_url](Configuration-Preference#geetest_url) 为一个**第三方极验人机验证打码平台**接口，以绕过人机验证
 
 ## 演示
 _旧版本的演示_
