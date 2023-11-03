@@ -355,6 +355,22 @@ https://github.com/adobe-fonts/source-han-sans
 
 ---
 
+## timezone
+
+### 说明
+
+兑换时间文本显示时区，默认使用上海时区。
+
+如切换到 `UTC` 时区，则显示的时间会比上海时间早8小时，而实际兑换计划的执行时间不受影响。
+
+**一般不需要更改。**
+
+### 默认值
+
+`Asia/Shanghai`
+
+---
+
 ## geetest_url
 
 ### 说明
