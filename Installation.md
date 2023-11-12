@@ -54,21 +54,25 @@
 
 ### QQGuild 适配器
 
+> **Warning**
+> 原 `nonebot-adapter-qqguild` 已停止维护，现已经更改至 `nonebot-adapter-qq` \
+> 从插件版本 `v1.4.0`开始也更换了适配器，一些安装步骤也进行了更改
+
 1. 如果你还没有创建过QQ频道机器人，请前往 [QQ 开放平台](https://q.qq.com/) 创建一个机器人  
     并获取机器人的 **开发者ID `token`** 和 **机器人令牌 `secret`**，用于下面的 QQGuild 配置
     > 📖 参考官方文档：[QQ 开放平台 - QQ 机器人](https://bot.q.qq.com/wiki/)
 
 2. 通过脚手架安装
     ```bash
-    nb adapter install nonebot-adapter-qqguild
+    nb adapter install nonebot-adapter-qq
     ```
 
 3. 编辑 NoneBot 基础配置文件，设置 QQGuild 的机器人帐号等
-    - ⚠️ 注意：配置项 `QQGUILD_BOTS` 中 `intent.direct_message` 需要设置为 `true`  
+    - ⚠️ 注意：配置项 `QQ_BOTS` 中 `intent.direct_message` 需要设置为 `true`  
         以开启 QQGuild 适配器的私聊消息处理
     - 例如修改为下面的配置
     ```dotenv
-    QQGUILD_BOTS='
+    QQ_BOTS='
     [ 
       { 
         "id": "114514",
@@ -82,12 +86,12 @@
       }
     ]
     '
-    QQGUILD_IS_SANDBOX=false
+    QQ_IS_SANDBOX=false
     DRIVER=~httpx+~websockets
     ```
     > 📖 参考官方文档：
     > - [NoneBot2 - .env 文件](https://nonebot.dev/docs/appendices/config#env-%E6%96%87%E4%BB%B6)
-    > - [QQGuild - 配置](https://github.com/nonebot/adapter-qqguild#%E9%85%8D%E7%BD%AE)
+    > - [QQGuild - 配置](https://github.com/nonebot/adapter-qq#%E9%85%8D%E7%BD%AE)
 
 ## 4. 安装本插件
 
