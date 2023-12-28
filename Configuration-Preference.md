@@ -511,3 +511,32 @@ JSON 模板中的 `{gt}` 和 `{challenge}` 为占位符，在发出网络请求�
 ### 默认值
 
 `data/nonebot-plugin-mystool/whitelist.txt`
+
+---
+
+## enable_admin_list
+
+### 说明
+
+是否启用管理员名单，启用后 [📃admin_list_path](#admin_list_path) 内的用户可为指定用户或全部用户执行米游社任务 / 游戏签到。
+
+具体命令用法可参考 [📃米游币任务](Information-Mission)、[📃游戏签到](Information-GameSign)。
+
+### 默认值
+
+`false`
+
+---
+
+## admin_list_path
+
+### 说明
+
+管理员名单路径，文件格式为TXT文本格式。  \
+每行填写一个用户ID（可以是QQ号也可以是QQ频道用户ID）  \
+**可随时进行修改**，不需要重启NoneBot机器人即可生效  \
+默认不会创建该文本文件，需要手动进行创建。
+
+### 默认值
+
+`data/nonebot-plugin-mystool/admin_list.txt`
