@@ -54,7 +54,7 @@
 
 ### QQGuild 适配器
 
-> **Warning**
+> [!Warning]
 > 原 `nonebot-adapter-qqguild` 已停止维护，现已经更改至 `nonebot-adapter-qq` \
 > 从插件版本 `v1.4.0`开始也更换了适配器，一些安装步骤也进行了更改
 
