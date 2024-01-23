@@ -10,6 +10,7 @@
 /原神便笺
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
+> [!NOTE]
+> 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
 
 使用命令后，机器人将会即刻把原神实时便笺信息推送给你。

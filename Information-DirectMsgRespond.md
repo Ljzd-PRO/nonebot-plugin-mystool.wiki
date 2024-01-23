@@ -12,6 +12,7 @@ QQ频道规定，在对方回复前最多只能发送三条私信消息
 /私信响应
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
+> [!NOTE]
+> 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
 
 使用命令后，机器人将会私信发送给你插件帮助信息（等同于私信使用 `/帮助` 命令）

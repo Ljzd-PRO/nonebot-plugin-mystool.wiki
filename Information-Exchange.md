@@ -20,7 +20,8 @@
 /兑换
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
+> [!NOTE]
+> 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
 
 使用命令后，机器人将会发送你绑定的每个米哈游账号的所有兑换计划信息 \
 你可以查看未来将要执行的兑换计划
@@ -43,7 +44,8 @@
 ```
 例如 `/兑换.- 2023123456`
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
+> [!NOTE]
+> 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
 
 
 其中 `{COMMAND_SEP}` 是 NoneBot 全局配置中的命令分隔符，可配置多个分隔符，默认只有 `.`
@@ -68,7 +70,8 @@ COMMAND_SEP=[".", " "]
 
 > `[分区]` 是可选参数
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
+> [!NOTE]
+> 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
 
 推荐直接使用 `/商品` 命令，机器人将会询问你要查看哪个分区（原神、崩坏三、米游社等）的商品信息 \
 也可以使用例如 `/商品 原神` 命令来直接获取该分区的商品信息
@@ -86,7 +89,8 @@ COMMAND_SEP=[".", " "]
 /商品 更新
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
+> [!NOTE]
+> 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
 
 使用后，插件将在后台即刻生成商品信息图片。
 

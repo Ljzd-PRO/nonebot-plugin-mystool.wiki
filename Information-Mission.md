@@ -12,7 +12,8 @@
 /任务 [用户ID]
 ```
 
-> ⚠️ 注意 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
+> [!NOTE]
+> 此处没有使用 [🔗 插件命令头](Configuration-Preference#command_start)
 
 ### 参数
 
