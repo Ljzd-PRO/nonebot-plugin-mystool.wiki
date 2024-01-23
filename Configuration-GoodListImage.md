@@ -1,6 +1,10 @@
 # 📂 商品信息图片生成 `class GoodListImageConfig`
 
-在 nonebot 目录下 `data/nonebot-plugin-mystool/plugin_data.json` 中的 `good_list_image_config` 更改
+在 nonebot 目录下 `data/nonebot-plugin-mystool/configV2.json` 中的 `good_list_image_config` 更改
+
+> [!NOTE]
+> `>=v1.0.0, <v2.0.0` 插件配置包含于 `plugin_data.json` \
+> `< v1.0.0` 插件配置文件为 `pluginConfig.json`
 
 ---
 

@@ -1,8 +1,10 @@
 # ⚙️ 插件偏好设置 `class Preference`
 
-在 nonebot 目录下 `data/nonebot-plugin-mystool/plugin_data.json` 中的 `preference` 更改
+在 nonebot 目录下 `data/nonebot-plugin-mystool/configV2.json` 中的 `preference` 更改
 
-**v1.0.0 之前的插件配置文件为 `pluginConfig.json`，与 v1.0.0 之后的版本不兼容**
+> [!NOTE]
+> `>=v1.0.0, <v2.0.0` 插件配置包含于 `plugin_data.json` \
+> `< v1.0.0` 插件配置文件为 `pluginConfig.json`
 
 ---
 
