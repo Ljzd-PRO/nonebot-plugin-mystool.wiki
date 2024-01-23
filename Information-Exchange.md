@@ -6,7 +6,7 @@
 - 机器人启动时会提示系统时间和网络时间之间的误差，如果误差偏大需要同步网络时间，防止错过兑换时间
 - 如果获取到的商品信息（`/商品`）中 兑换时间 和米游社App里看到的不一致，可能是时区设置不正确，可尝试在 `.env` 文件中更改时区设置：
     ```dotenv
-    APSCHEDULER_CONFIG={"apscheduler.timezone": "Asia/Shanghai"}
+    APSCHEDULER_CONFIG='{"apscheduler.timezone": "Asia/Shanghai"}'
     ```
     > 🔗 相关链接  
   > [dotenv-配置文件](https://v2.nonebot.dev/docs/appendices/config#dotenv-%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)  
