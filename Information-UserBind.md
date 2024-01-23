@@ -23,7 +23,7 @@
 
 1. 之前在QQ聊天中使用机器人，已经登录了米哈游账号，现在切换到了QQ频道，想要绑定之前的数据
 2. 使用QQ聊天平台发送 `/用户绑定.UUID` 命令获取用户的UUID密钥
-3. 如果机器人无法登录QQ聊天平台，你可以查看插件数据文件 `data/nonebot-plugin-mystool/plugin_data.json` 中的 `users`  
+3. 如果机器人无法登录QQ聊天平台，你可以查看插件数据文件 `data/nonebot-plugin-mystool/dataV2.json` 中的 `users`  
     找到你的QQ聊天平台账号，查看其 `uuid` 值，即为你的UUID密钥
 4. 例如你的UUID密钥为 `dabad4ea-b9e7-4e5b-919e-1b90ac1da5d1`
 5. 使用QQ频道平台发送如下命令，将UUID密钥发送给机器人
