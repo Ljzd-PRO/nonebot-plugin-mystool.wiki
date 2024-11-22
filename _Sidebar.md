@@ -24,5 +24,7 @@
 [📲网络请求设备信息](Configuration-DeviceConfig)<br>
 [🌐生成Headers中的DS所需Salt设置](Configuration-SaltConfig)<br>
 
+[🛡️关于人机验证打码平台的配置](Configuration-Geetest)<br>
+
 **源码说明**<br>
 [📃️代码结构](Source-Structure)<br>

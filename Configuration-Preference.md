@@ -401,6 +401,10 @@ https://github.com/adobe-fonts/source-han-sans
 
 无，为可选项。
 
+### 使用参考
+
+建议参考 [#281](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/issues/281) 进行配置
+
 ---
 
 ## geetest_params
@@ -425,6 +429,10 @@ https://github.com/adobe-fonts/source-han-sans
 
 无，为可选项。
 
+### 使用参考
+
+建议参考 [#281](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/issues/281) 进行配置
+
 ---
 
 ## geetest_json
@@ -443,6 +451,10 @@ JSON 模板中的 `{gt}` 和 `{challenge}` 为占位符，在发出网络请求�
   "challenge": "{challenge}"
 }
 ```
+
+### 使用参考
+
+建议参考 [#281](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/issues/281) 进行配置
 
 ---
 
