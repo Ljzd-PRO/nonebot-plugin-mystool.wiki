@@ -3,6 +3,9 @@
 在 nonebot 目录下 `data/nonebot-plugin-mystool/configV2.json` 中的 `preference` 更改
 
 > [!NOTE]
+> 更新可能不及时，完整的配置参考 [model/config.py](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/blob/stable/src/nonebot_plugin_mystool/model/config.py)
+
+> [!NOTE]
 > `>=v1.0.0, <v2.0.0` 插件配置包含于 `plugin_data.json` \
 > `< v1.0.0` 插件配置文件为 `pluginConfig.json`
 
@@ -428,6 +431,22 @@ https://github.com/adobe-fonts/source-han-sans
 ### 默认值
 
 无，为可选项。
+
+### 使用参考
+
+建议参考 [#281](https://github.com/Ljzd-PRO/nonebot-plugin-mystool/issues/281) 进行配置
+
+---
+
+## global_geetest
+
+### 说明
+
+是否使用插件配置的全局打码接口，而不是用户个人配置的打码接口，默认关闭
+
+### 默认值
+
+`false`
 
 ### 使用参考
 
